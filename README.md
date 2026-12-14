@@ -4,7 +4,7 @@ The Python behind the quant animations on [@quant.dhawan](https://www.instagram.
 
 Every reel, hero image and carousel starts as a script in this repository. Each one takes a single idea from quantitative finance, econophysics or stochastic calculus and renders it: a Marchenko-Pastur eigenvalue spectrum separating signal from noise, a Hawkes process clustering its own aftershocks, an implied volatility surface breathing across strikes. The maths is the point. The animation is how it gets explained.
 
-**73 topics. 81 scripts. One idea each.**
+**74 topics. 82 scripts. One idea each.**
 
 ```
 ├── Marchenko/
@@ -31,7 +31,7 @@ Most scripts run with nothing but that stack. Three folders (`Wavelet Transform`
 
 If you are starting from zero, `Beginner Quant Projects/` is the door: efficient frontier, EWMA, mean reversion, Monte Carlo GBM, Sharpe ratio. Five scripts, plainly written.
 
-## The 73 topics
+## The 74 topics
 
 **Start here**
 `Beginner Quant Projects` · `Quant Research Projects`
@@ -40,7 +40,7 @@ If you are starting from zero, `Beginner Quant Projects/` is the door: efficient
 `Bachlier` · `Black Scholes` · `Brownian Bridge` · `Cox process` · `GBM` · `Gamma Pins` · `Girsanov` · `Heston Model` · `IV surface` · `Ito Lemma` · `longstaff schwartz` · `Optimal Stopping` · `Ornstein-Uhlenbeck` · `OU Converge` · `Rough Volatility` · `SABR`
 
 **Tails, distributions and simulation**
-`Fat Tails` · `fat tail isosurface` · `Mandelbrot` · `Monte Carlo` · `Multifractal` · `Return Distribution` · `Sequential Monte Carlo` · `Wasserstein`
+`Fat Tails` · `fat tail isosurface` · `Hundred Years Returns` · `Mandelbrot` · `Monte Carlo` · `Multifractal` · `Return Distribution` · `Sequential Monte Carlo` · `Wasserstein`
 
 **Correlation, covariance and portfolios**
 `Cointegration` · `Copulas` · `Hierarchical risk parity` · `Kelly Criterion` · `Marchenko` · `MST` · `RMT_Correlation_Filter` · `Sector Orrery` · `Sharpe Ratio` · `Statistical Arbitrage`
