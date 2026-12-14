@@ -4,7 +4,7 @@ The Python behind the quant animations on [@quant.dhawan](https://www.instagram.
 
 Every reel, hero image and carousel starts as a script in this repository. Each one takes a single idea from quantitative finance, econophysics or stochastic calculus and renders it: a Marchenko-Pastur eigenvalue spectrum separating signal from noise, a Hawkes process clustering its own aftershocks, an implied volatility surface breathing across strikes. The maths is the point. The animation is how it gets explained.
 
-**72 topics. 80 scripts. One idea each.**
+**73 topics. 81 scripts. One idea each.**
 
 ```
 ├── Marchenko/
@@ -31,7 +31,7 @@ Most scripts run with nothing but that stack. Three folders (`Wavelet Transform`
 
 If you are starting from zero, `Beginner Quant Projects/` is the door: efficient frontier, EWMA, mean reversion, Monte Carlo GBM, Sharpe ratio. Five scripts, plainly written.
 
-## The 72 topics
+## The 73 topics
 
 **Start here**
 `Beginner Quant Projects` · `Quant Research Projects`
@@ -43,7 +43,7 @@ If you are starting from zero, `Beginner Quant Projects/` is the door: efficient
 `Fat Tails` · `fat tail isosurface` · `Mandelbrot` · `Monte Carlo` · `Multifractal` · `Return Distribution` · `Sequential Monte Carlo` · `Wasserstein`
 
 **Correlation, covariance and portfolios**
-`Cointegration` · `Copulas` · `Hierarchical risk parity` · `Kelly Criterion` · `Marchenko` · `MST` · `RMT_Correlation_Filter` · `Sharpe Ratio` · `Statistical Arbitrage`
+`Cointegration` · `Copulas` · `Hierarchical risk parity` · `Kelly Criterion` · `Marchenko` · `MST` · `RMT_Correlation_Filter` · `Sector Orrery` · `Sharpe Ratio` · `Statistical Arbitrage`
 
 **Signal processing and time series**
 `FFT` · `Fisher Transfrom` · `GARCH` · `Hidden Markov` · `Hilbert Transfrom` · `Hurst Exponent` · `Kalman` · `Lyapunov Exponent` · `Poincare` · `Recurrence` · `SSA` · `Wavelet Transform`
